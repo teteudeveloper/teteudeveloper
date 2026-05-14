@@ -1,16 +1,18 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:8A2BE2&height=160&section=header&text=teteu&fontSize=50&fontColor=fff&animation=fadeIn&fontAlignY=35&desc=Full-%Stack%20Developer%&descSize=20&descAlignY=55"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,100:3B82F6&height=160&section=header&text=teteu&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20Engineer&descSize=20&descAlignY=55"/>
 
-<img src="https://readme-typing-svg.herokuapp.com/?color=8A2BE2&size=25&center=true&vCenter=true&width=1000&lines=Welcome+to+my+Profile!;Full-Stack+Developer;Always+learning+new+things" />
+<img src="https://readme-typing-svg.herokuapp.com/?color=60A5FA&size=25&center=true&vCenter=true&width=1000&lines=Software+Engineer;Building+scalable+backend+systems;Focused+on+maintainable+software;Designing+reliable+applications;Backend+Architecture+%26+APIs" />
+
+<br/>
 
 <h2>Tech Stack</h2>
-<img src="https://skillicons.dev/icons?i=ts,js,tailwindcss,react,next,nodejs,astro,java,spring,postgresql,mysql,git,aws,docker&theme=dark" />
 
-<img height="180px" src="https://github-readme-stats.vercel.app/api?username=teteudeveloper&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0d1117&title_color=8A2BE2&icon_color=8A2BE2&include_all_commits=true&count_private=true"/>
+<img src="https://skillicons.dev/icons?i=php,laravel,java,spring,mysql,postgresql,aws,docker&theme=dark" />
 
-<img height="180px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=teteudeveloper&layout=compact&theme=midnight-purple&hide_border=true&bg_color=0d1117&title_color=8A2BE2"/>
+<br/>
+<br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:8A2BE2&height=120&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,100:3B82F6&height=120&section=footer"/>
 
 </div>
