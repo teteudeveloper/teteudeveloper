@@ -19,7 +19,7 @@
 <img src="https://img.shields.io/badge/RAG-1F2937?style=for-the-badge&logo=databricks&logoColor=60A5FA"/>
 <img src="https://img.shields.io/badge/AI%20Agents-1F2937?style=for-the-badge&logo=probot&logoColor=60A5FA"/>
 <img src="https://img.shields.io/badge/MCP-1F2937?style=for-the-badge&logo=anthropic&logoColor=white"/>
-<img src="https://img.shields.io/badge/Prompt%20Engineering-1F2937?style=for-the-badge&logo=openaigym&logoColor=60A5FA"/>
+<img src="https://img.shields.io/badge/Vector%20Search-1F2937?style=for-the-badge&logo=elasticsearch&logoColor=60A5FA"/>
 <br/>
 <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
 <img src="https://img.shields.io/badge/Hugging%20Face-1F2937?style=for-the-badge&logo=huggingface&logoColor=FFD21E"/>
